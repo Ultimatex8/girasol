@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Un regalo para ti ❤️</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Cormorant+Garamond:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+<body>
+    <div id="clock"></div>
+    <div class="start-screen" id="startScreen">
+        <h1 class="start-title">Un regalo para ti ❤️</h1>
+        <button class="start-button" id="startBtn">Abrir</button>
+        <div class="love-message-content" style="margin-top: 2rem; animation: none; max-width: 80%; padding: 1.5rem;">
+            <p style="font-size: 1.2rem; line-height: 1.8; margin-bottom: 0; text-align: center; color: #f0f0f0;">Este girasol 🌻 es un reflejo de lo que siento por ti, que siempre buscará la luz de tu sonrisa y, te prometo, jamás se marchitará en mi corazón. ❤️</p>
+        </div>
+    </div>
+
+    <script>
+        document.getElementById('startBtn').addEventListener('click', () => {
+            window.location.href = 'main.html';
+        });
+    </script>
+    <footer>
+        <p>❤️ Del Ing. de Sistemas Erick para Yelvy, con todo mi cariño y un girasol que representa la luz que traes a mi vida. ❤️</p>
+    </footer>
+    <script src="js/clock.js"></script>
+</body>
+</html>

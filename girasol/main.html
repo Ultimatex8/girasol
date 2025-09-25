@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feliz 21 de septiembre❤️ ❤️</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Cormorant+Garamond:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <canvas id="starrySkyCanvas"></canvas>
+
+    <div class="flotantes-container" id="flotantesContainer"></div>
+    <div class="light light-1"></div><div class="light light-2"></div><div class="light light-3"></div><div class="light light-4"></div><div class="light light-5"></div><div class="light light-6"></div><div class="light light-7"></div><div class="light light-8"></div><div class="light light-9"></div><div class="light light-10"></div><div class="light light-11"></div><div class="light light-12"></div><div class="light light-13"></div><div class="light light-14"></div><div class="light light-15"></div><div class="light light-16"></div><div class="light light-17"></div><div class="light light-18"></div><div class="light light-19"></div><div class="light light-20"></div><div class="light light-21"></div><div class="light light-22"></div><div class="light light-23"></div><div class="light light-24"></div><div class="light light-25"></div><div class="light light-26"></div><div class="light light-27"></div><div class="light light-28"></div><div class="light light-29"></div><div class="light light-30"></div><div class="light light-31"></div><div class="light light-32"></div><div class="light light-33"></div><div class="light light-34"></div><div class="light light-35"></div><div class="light light-36"></div><div class="light light-37"></div><div class="light light-38"></div><div class="light light-39"></div><div class="light light-40"></div>
+
+    <div class="main-content animation-paused" id="mainContainer">
+        
+        <h1 class="main-title">Feliz 21 de septiembre Mi Yelvy ❤️</h1>
+
+        <div class="sunflower-container">
+            <div class="sunflower">
+                <div class="flower_wrapper">
+                    <div class="flower_stem"></div>
+                    <div class="flower_center">
+                        <div class="center_dot center_dot-1"></div><div class="center_dot center_dot-2"></div><div class="center_dot center_dot-3"></div><div class="center_dot center_dot-4"></div><div class="center_dot center_dot-5"></div><div class="center_dot center_dot-6"></div><div class="center_dot center_dot-7"></div><div class="center_dot center_dot-8"></div>
+                    </div>
+                    <div class="flower_petal flower_petal-1"></div><div class="flower_petal flower_petal-2"></div><div class="flower_petal flower_petal-3"></div><div class="flower_petal flower_petal-4"></div><div class="flower_petal flower_petal-5"></div><div class="flower_petal flower_petal-6"></div><div class="flower_petal flower_petal-7"></div><div class="flower_petal flower_petal-8"></div><div class="flower_petal flower_petal-9"></div><div class="flower_petal flower_petal-10"></div><div class="flower_petal flower_petal-11"></div><div class="flower_petal flower_petal-12"></div>
+                    <div class="flower_leaf flower_leaf-1"></div><div class="flower_leaf flower_leaf-2"></div>
+                </div>
+            </div>
+        </div>
+
+        <section class="love-message-section">
+            <div class="love-message-content">
+                <h2>Mi Girasol🌻</h2>
+                <p>Dicen que los girasoles buscan la luz del sol, que giran para encararlo y absorber su energía. Para mí, tú eres ese sol. No necesito buscar en el cielo, porque tu sonrisa ilumina mis días más grises y tu risa es la melodía que le da color a mi mundo. Eres la luz que guía mis pensamientos y la calidez que reconforta mi corazón.</p>
+                <p>Cada momento a tu lado es como descubrir un nuevo pétalo en esta flor que es nuestro cariño: único, vibrante y lleno de vida. A veces me detengo a pensar en la suerte que tengo de haberte encontrado, de que nuestros caminos se cruzaran. Eres mi casualidad más bonita, esa que no esperaba pero que ahora no imagino mi vida sin ella.</p>
+                <p>Quiero que este pequeño detalle te recuerde lo increíblemente especial que eres. Que, al igual que este girasol, tu esencia es fuerte, radiante y capaz de traer alegría a todo lo que te rodea. Gracias por ser tú, por tu paciencia, por tu cariño y por cada instante compartido.</p>
+                <img src="img/flower.png" alt="Flor amarilla" class="footer-image">
+            </div>
+        </section>
+    </div>
+
+    <div style="text-align: center; margin-top: 2rem;">
+        <button class="start-button" onclick="window.location.href='index.html'">Volver al inicio</button>
+    </div>
+
+    <audio id="backgroundMusic" loop>
+        <source src="audio/FLORES-AMARILLAS.mp3" type="audio/mpeg">
+        Tu navegador no soporta el elemento de audio.
+    </audio>
+
+    <button id="musicButton">
+        <svg id="playIcon" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"></path></svg>
+        <svg id="pauseIcon" viewBox="0 0 24 24"><path d="M6 19h4V5H6v14zm8-14v14h4V5h-4z"></path></svg>
+    </button>
+
+    <script src="js/script.js"></script>
+    
+    <script>
+        // Starry Sky Animation
+        const canvas = document.getElementById('starrySkyCanvas');
+        const ctx = canvas.getContext('2d');
+        let stars = [];
+        const numStars = 200;
+
+        function resizeCanvas() {
+            canvas.width = window.innerWidth;
+            canvas.height = window.innerHeight;
+            createStars();
+        }
+
+        function createStars() {
+            stars = [];
+            for (let i = 0; i < numStars; i++) {
+                stars.push({
+                    x: Math.random() * canvas.width,
+                    y: Math.random() * canvas.height,
+                    radius: Math.random() * 1.5 + 0.5, // 0.5 to 2
+                    velocity: Math.random() * 0.5 + 0.1, // 0.1 to 0.6
+                    alpha: Math.random() * 0.5 + 0.5 // 0.5 to 1
+                });
+            }
+        }
+
+        function animateStars() {
+            requestAnimationFrame(animateStars);
+            ctx.clearRect(0, 0, canvas.width, canvas.height);
+
+            stars.forEach(star => {
+                star.y += star.velocity;
+                if (star.y > canvas.height) {
+                    star.y = 0;
+                    star.x = Math.random() * canvas.width;
+                }
+
+                ctx.beginPath();
+                ctx.arc(star.x, star.y, star.radius, 0, Math.PI * 2);
+                ctx.fillStyle = `rgba(255, 255, 255, ${star.alpha})`;
+                ctx.fill();
+            });
+        }
+
+        window.addEventListener('resize', resizeCanvas);
+        resizeCanvas();
+        animateStars();
+    </script>
+    </body>
